@@ -1,0 +1,81 @@
+# ========================
+# Python
+# ========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pyt
+*.pdb
+*.egg
+*.egg-info/
+dist/
+build/
+*.so
+*.log
+
+# ========================
+# Virtual environments
+# ========================
+# Conda environments
+env/
+venv/
+.LLM2/         # si tu veux ignorer ton env conda spécifique local
+*.conda
+*.condarc
+.conda/
+
+# ========================
+# IDE / Editor
+# ========================
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.bak
+*.tmp
+
+# ========================
+# Data files (optionnel)
+# ========================
+data/*.txt
+data/*.csv
+data/*.json
+
+# ========================
+# Jupyter / Notebook
+# ========================
+.ipynb_checkpoints/
+
+# ========================
+# Streamlit
+# ========================
+.streamlit/
+
+# ========================
+# Mac / OS
+# ========================
+.DS_Store
+Thumbs.db
+
+# ========================
+# Logs / temp
+# ========================
+*.log
+*.tmp
+*.cache
+
+# ========================
+# PDF / Uploads
+# ========================
+*.pdf
+
+# ========================
+# Python packages
+# ========================
+*.egg-info/
+pip-log.txt
+pip-delete-this-directory.txt
+
